@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# Airflow
+logs/
+plugins/
+airflow-worker.pid
+airflow-webserver.pid
+airflow-scheduler.pid
+
+# IDE
+.vscode/
+.idea/
+
+# Data
+*.xlsx
+*.csv

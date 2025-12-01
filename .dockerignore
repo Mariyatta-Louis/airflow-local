@@ -1,0 +1,13 @@
+# Ignore unnecessary files when building the image
+logs/
+output_excel/
+venv/
+.git/
+.vscode/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+docker-compose.yaml
+*.log
