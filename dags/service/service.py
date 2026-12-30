@@ -10,11 +10,11 @@ from sqlalchemy.engine import URL
 # -------------------------------------------------------------------
 # DATABASE CONNECTION (RDS)
 # -------------------------------------------------------------------
-PG_HOST = "titan-database-1.chkeu0qa25jq.us-east-1.rds.amazonaws.com"
-PG_DB = "airflowtest"
-PG_USER = "postgres"
-PG_PASSWORD = "IuxVCPTPDNT4fwZPVPgP"
-PG_PORT = 5432
+PG_HOST = os.getenv('PG_HOST', "titan-database-1.chkeu0qa25jq.us-east-1.rds.amazonaws.com")
+PG_DB = os.getenv('PG_DB', "airflowtest")
+PG_USER = os.getenv('PG_USER', "postgres")
+PG_PASSWORD = os.getenv('PG_PASSWORD')
+PG_PORT = os.getenv('PG_PORT', 5432)
 
 
 def get_db_engine():
